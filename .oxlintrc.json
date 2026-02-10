@@ -8,6 +8,9 @@
     "builtin": true
   },
   "ignorePatterns": ["dist", "node_modules"],
+  "rules": {
+    "eslint/no-console": "error"
+  },
   "overrides": [
     {
       "files": ["**/*.{ts,tsx}"],
