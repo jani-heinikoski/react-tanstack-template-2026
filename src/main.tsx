@@ -2,6 +2,7 @@ import { StrictMode } from 'react';
 import ReactDOM from 'react-dom/client';
 import { RouterProvider, createRouter } from '@tanstack/react-router';
 import { routeTree } from './routeTree.gen';
+import { CssBaseline } from '@mui/material';
 import './index.css';
 import './i18n.ts';
 
@@ -18,7 +19,10 @@ if (!rootElement.innerHTML) {
   const root = ReactDOM.createRoot(rootElement);
   root.render(
     <StrictMode>
-      <RouterProvider router={router} />
+      <>
+        <CssBaseline enableColorScheme={true} />
+        <RouterProvider router={router} />
+      </>
     </StrictMode>,
   );
 }
